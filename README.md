@@ -418,21 +418,17 @@ Error: Failed to connect to Qdrant at http://localhost:6333
 
 ## 📝 License
 
-[Add your license here]
 
 ---
 
 ## 🤝 Contributing
 
-[Add contribution guidelines here]
+
 
 ---
 
 ## 📧 Support
 
-For questions or issues, please [open an issue on GitHub/contact support]
 
 ---
 
-**Last Updated:** May 2026  
-**Version:** 0.1.0
