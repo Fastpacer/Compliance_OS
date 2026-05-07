@@ -1,0 +1,35 @@
+[project]
+name = "compliance-os"
+version = "0.1.0"
+description = "Multi-agent legal compliance RAG system"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "python-dotenv",
+    "pydantic",
+    "pydantic-settings",
+    "langchain",
+    "langchain-community",
+    "langchain-text-splitters",
+    "sentence-transformers",
+    "qdrant-client",
+    "pymupdf",
+    "pypdf",
+    "groq",
+    "openai",
+    "tiktoken",
+    "numpy",
+    "pandas",
+    "python-multipart",
+    "httpx",
+    "rank-bm25",
+    "langgraph>=1.1.10",
+    "streamlit>=1.57.0",
+    "requests>=2.33.1",
+]
+
+[tool.uv]
+dev-dependencies = []
